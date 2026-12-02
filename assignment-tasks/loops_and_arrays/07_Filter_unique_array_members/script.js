@@ -19,3 +19,13 @@ alert( unique(strings) ); // Hare, Krishna, :-O
 
 Link: https://javascript.info/array-methods#filter-unique-array-members
 */
+
+function unique(arr) {
+  return arr.filter((item, i) => arr.indexOf(item) === i);
+}
+
+let strings = ["Hare", "Krishna", "Hare", "Krishna",
+  "Krishna", "Krishna", "Hare", "Hare", ":-O"
+];
+
+alert( unique(strings) ); // Hare, Krishna, :-O
