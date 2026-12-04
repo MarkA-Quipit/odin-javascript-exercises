@@ -1,5 +1,10 @@
 const sumAll = function(first, last) {
-    if(first >= 0 && last >= 0){
+    if(first >= 0 && last >= 0 && Number.isInteger(first) === true && Number.isInteger(last) === true ){
+        if(first > last){
+            let copy = first;
+            first = last;
+            last = copy;
+        }
         let i = 0;
         let sum = 0;
         for(i = first; i <= last; i++){
@@ -7,7 +12,7 @@ const sumAll = function(first, last) {
         }
         return sum;
     }
-    return "ERROR";
+    return 'ERROR';
 };
 
 // Do not edit below this line
