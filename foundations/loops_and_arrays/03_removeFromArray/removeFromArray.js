@@ -1,8 +1,5 @@
 const removeFromArray = function(arr, ...remove) {
-    // Singular
-    // return arr.filter((item) => item !== remove);
-
-    return arr.filter((item) => item !== remove.map(item));
+    return arr.filter(item => remove.includes(item) === false);
 };
 
 // Do not edit below this line
