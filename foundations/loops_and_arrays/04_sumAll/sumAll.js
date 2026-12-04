@@ -1,5 +1,7 @@
 const sumAll = function(first, last) {
+    // Check for conditionals
     if(first >= 0 && last >= 0 && Number.isInteger(first) === true && Number.isInteger(last) === true ){
+        // Exchanging position to accommodate large number first
         if(first > last){
             let copy = first;
             first = last;
